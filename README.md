@@ -26,10 +26,10 @@ I am a Mechanical Design Engineer with experience in mechanical seal design, 2D 
 2D mechanical drafting and engineering drawings.
 
 ### 02. SOLIDWORKS Designs
-3D modelling, mechanical components, sheet metal, assembly designs and 2D drat.
+3D modelling, 2D drat, mechanical components, sheet metal, and assembly designs.
 
 ### 03. Catia V5
-3D modelling, mechanical components, assembly designs and 2D drat.
+3D modelling, 2D drat. mechanical components,and assembly designs.
 
 ## Career Interests
 
