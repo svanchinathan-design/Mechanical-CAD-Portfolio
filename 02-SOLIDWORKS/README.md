@@ -1,3 +1,3 @@
 # SOLIDWORKS Projects
 
-3D Modelling, Mechanical Components, Sheet Metal and Assembly Designs.
+3D Modelling,2D Drating, Mechanical Components, Sheet Metal and Assembly Designs.
