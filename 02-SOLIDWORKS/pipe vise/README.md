@@ -40,19 +40,11 @@ A Pipe Vice is a mechanical holding device used to securely grip pipes during cu
 
 ![Exploded View](Images/07-Exploded-View.png)
 
-## 5. Software and Skills
-
-- SOLIDWORKS 3D Part Modelling
-- Mechanical Component Design
-- Assembly Modelling
-- Mechanical Design Fundamentals
-- Engineering Visualization
-
-## 6. Project Files
+## 5. Project Files
 
 [View CAD Files](CAD-Files/)
 
-## 7. Learning Outcomes
+## 6. Learning Outcomes
 
 - Understanding pipe vice construction.
 - Designing individual mechanical components.
