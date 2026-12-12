@@ -10,11 +10,7 @@ Designed a Pipe Vice using SOLIDWORKS to understand its mechanical construction,
 
 A Pipe Vice is a mechanical holding device used to securely grip pipes during cutting, threading and other workshop operations.
 
-## 2. Complete Assembly
-
-![Pipe Vice Assembly](Images/01-Complete-Assembly.png)
-
-## 3. Individual Component Designs
+## 2. Individual Component Designs
 
 ### Component 01 – Base
 
@@ -36,15 +32,15 @@ A Pipe Vice is a mechanical holding device used to securely grip pipes during cu
 
 ![Handle](Images/06-Handle.png)
 
-## 4. Exploded Assembly
+## 3. Exploded Assembly
 
 ![Exploded View](Images/07-Exploded-View.png)
 
-## 5. Project Files
+## 4. Project Files
 
 [View CAD Files](CAD-Files/)
 
-## 6. Learning Outcomes
+## 5. Learning Outcomes
 
 - Understanding pipe vice construction.
 - Designing individual mechanical components.
